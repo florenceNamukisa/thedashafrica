@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dash News - Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body data-page="home">
+    <header class="site-header" role="banner">
+        <div class="topbar">
+            <div class="container topbar-inner">
+                <nav class="toplinks" aria-label="Top navigation">
+                    <a class="toplink" href="contact.html">Advertise with Us</a>
+                    <a class="toplink" href="contact.html">Let’s Cover Your Story</a>
+                    <a class="toplink" href="about.html">Career Opportunities</a>
+                    <a class="toplink" href="#newsletter">Our Newsletter</a>
+                </nav>
+                <div class="topright">
+                    <button class="toplink" id="theme-toggle" type="button" aria-pressed="false"
+                        aria-label="Toggle dark mode">Dark</button>
+                    <a class="social" href="#" aria-label="Facebook" title="Facebook">f</a>
+                    <a class="social" href="#" aria-label="Twitter" title="Twitter">t</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="brandbar">
+            <div class="container brandbar-inner">
+                <a class="logo" href="index.html" aria-label="Dash News Home">
+                    <img class="logo-img" src="assets/images/logo.png" alt="Dash News" />
+                </a>
+
+                <div class="ad-slot" aria-label="Sponsored ads">
+                    <a class="ad-rotator" id="ad-rotator" href="#" aria-label="Advertisement"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="catbar">
+            <div class="container catbar-inner">
+                <nav class="catnav" aria-label="Primary navigation">
+                    <a class="cat-link is-active" href="index.html">Home</a>
+                    <a class="cat-link" href="category.html?c=business">Business</a>
+                    <a class="cat-link" href="category.html?c=finance">Finance</a>
+                    <a class="cat-link" href="category.html?c=technology">Technology</a>
+                    <div class="nav-more">
+                        <button class="cat-link nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false"
+                            id="more-btn">Other Sectors</button>
+                        <div class="menu" id="more-menu" role="menu" aria-label="Other sectors">
+                            <a class="menu-link" href="category.html?c=economy">Economy</a>
+                            <a class="menu-link" href="category.html?c=society">Society & Lifestyle</a>
+                            <a class="menu-link" href="category.html?c=energy">Energy</a>
+                            <a class="menu-link" href="category.html?c=health">Health</a>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="cat-actions">
+                    <a class="cat-icon" href="search.html" aria-label="Search" title="Search">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true">
+                            <path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor"
+                                stroke-width="2" />
+                            <path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="mobile" id="mobile-nav" hidden>
+                <div class="container mobile-inner">
+                    <form class="mobile-search" action="search.html" method="get">
+                        <label class="sr-only" for="mobile-q">Search</label>
+                        <input id="mobile-q" name="q" type="search" placeholder="Search..." />
+                        <button class="btn" type="submit">Go</button>
+                    </form>
+                    <div class="mobile-links">
+                        <a href="index.html">Home</a>
+                        <a href="category.html?c=business">Business</a>
+                        <a href="category.html?c=finance">Finance</a>
+                        <a href="category.html?c=technology">Technology</a>
+                        <a href="category.html?c=economy">Economy</a>
+                        <a href="category.html?c=society">Society & Lifestyle</a>
+                        <a href="category.html?c=energy">Energy</a>
+                        <a href="category.html?c=health">Health</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <button class="toplink" id="theme-toggle-mobile" type="button" aria-pressed="false"
+                            aria-label="Toggle dark mode">Dark</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Featured News">
+            <div id="featured-primary" class="hero-left">
+                <div class="carousel" id="hero-carousel">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Slides will be injected here with data -->
+
+                    </div>
+                    <button class="carousel-arrow prev" id="carousel-prev" aria-label="Previous slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m15 18-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <button class="carousel-arrow next" id="carousel-next" aria-label="Next slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m9 18 6-6-6-6" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots" id="carousel-dots">
+                        <!-- Dots will be injected here -->
+                    </div>
+                </div>
+            </div>
+            <div id="featured-secondary" class="hero-right"></div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="panel newsletter" id="newsletter">
+            <div class="stack">
+                <h3>The Dash Briefing</h3>
+                <p>Get the most important stories in finance, tech, and economy delivered to your inbox every morning.
+                </p>
+                <form id="newsletter-form" class="mobile-search">
+                    <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required />
+                    <button class="btn" type="submit">Subscribe</button>
+                </form>
+                <p class="fine" id="newsletter-status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Content Grid -->
+        <section class="grid-2">
+            <div class="stack">
+                <div class="panel-header">
+                    <h2>Latest Stories</h2>
+                </div>
+                <div id="latest-feed" class="feed"></div>
+            </div>
+
+            <aside class="panel">
+                <div class="panel-header">
+                    <h2>Trending Now</h2>
+                </div>
+                <ol class="trending" id="trending-list"></ol>
+
+                <div class="divider"></div>
+
+                <div class="card card-tight" style="padding: 16px; background: var(--subtle); border-style: dashed;">
+                    <h3>Expert Analysis</h3>
+                    <p class="muted">Deep dives into the trends shaping the continent's digital economy.</p>
+                    <a href="category.html?c=technology" class="link">View special reports →</a>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <div>
+                <div class="footer-brand">
+                    <span class="logo-mark">D</span>
+                    <div>
+                        <strong>Dash News</strong>
+                        <div class="muted">A news-style blog template (HTML/CSS/JS/TS).</div>
+                    </div>
+                </div>
+                <p class="muted">Built with an editorial-first layout: fast scanning, clean typography, and clear
+                    navigation.</p>
+            </div>
+
+            <div class="footer-cols">
+                <div>
+                    <h4>Pages</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="search.html">Search</a>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <a href="category.html?c=business">Business</a>
+                    <a href="category.html?c=finance">Finance</a>
+                    <a href="category.html?c=technology">Technology</a>
+                    <a href="category.html?c=economy">Economy</a>
+                    <a href="category.html?c=society">Society & Lifestyle</a>
+                    <a href="category.html?c=energy">Energy</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span class="muted">© 2026 Dash News</span>
+            <span class="muted">Orange · White · Black</span>
+        </div>
+    </footer>
+
+    <script src="posts.js"></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>

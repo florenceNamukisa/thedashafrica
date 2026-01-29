@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dash News - Category</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body data-page="category">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="page-hero">
+      <div>
+        <p class="kicker" id="category-kicker">Category</p>
+        <h1 id="category-title">Stories</h1>
+        <p class="lead" id="category-subtitle">Latest stories and analysis.</p>
+      </div>
+    </div>
+
+    <div class="search-chips" id="category-chips"></div>
+
+    <section class="grid-2">
+      <div>
+        <div class="panel-header">
+          <h2>Latest</h2>
+          <span class="muted" id="category-count"></span>
+        </div>
+        <div id="category-feed" class="feed"></div>
+        <div class="pager" id="category-pager"></div>
+      </div>
+
+      <aside class="stack">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Top of Sector</h2>
+          </div>
+          <div id="category-top" class="feed feed-tight"></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="posts.js"></script>
+  <script src="script.js" defer></script>
+</body>
+
+</html>

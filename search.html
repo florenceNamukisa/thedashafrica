@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dash News - Search</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body data-page="search">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="page-hero">
+      <form action="search.html" method="get" class="mobile-search">
+        <input id="search-input" name="q" type="search" placeholder="Search topics..." required />
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+
+    <h1 id="search-title">Search</h1>
+    <div class="search-chips" id="search-chips"></div>
+
+    <div class="panel-header">
+      <h2 id="search-count">Matches</h2>
+    </div>
+    <div id="search-results" class="feed"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="posts.js"></script>
+  <script src="script.js" defer></script>
+</body>
+
+</html>
